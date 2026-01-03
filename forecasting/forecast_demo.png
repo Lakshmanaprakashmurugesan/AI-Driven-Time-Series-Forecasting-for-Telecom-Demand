@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# OS
+.DS_Store
+
+# Outputs
+outputs/
+*.png
+
+# Data (keep CSV optional – choose ONE)
+# data/realistic_telecom_sales.csv
